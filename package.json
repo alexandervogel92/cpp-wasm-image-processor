@@ -1,0 +1,17 @@
+{
+  "name": "high-performance-data-processor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "files": [
+    "src",
+    "cpp",
+    "wasm",
+    "docs",
+    "README.md"
+  ],
+  "scripts": {
+    "build:wasm": "make -C cpp",
+    "build": "npm run build:wasm"
+  }
+}
